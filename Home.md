@@ -4,9 +4,9 @@
 
 [Game screens and flow](https://github.com/AppleLau/Battleship2016/wiki/Game-screens-and-flow)
 
-[Gameplay](https://github.com/AppleLau/Battleship2016/wiki/Gameplay)
-
 [User Interface](https://github.com/AppleLau/Battleship2016/wiki/User-interface)
+
+[Gameplay](https://github.com/AppleLau/Battleship2016/wiki/Gameplay)
 
 [Assets](https://github.com/AppleLau/Battleship2016/wiki/Assets)
 
