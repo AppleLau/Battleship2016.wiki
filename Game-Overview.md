@@ -3,8 +3,9 @@
 
 Battleship (or Battleships) is a game for two players where you try to guess the location of five ships your opponent has hidden on a grid. Players take turns calling out a row and column, attempting to name a square containing enemy ships.
 
-**Game rules:**
-Players: 2 players
+# _**Game rules:**_
+
+**Players:** 2 players
 
 Contents: Each player gets a board with two grids, five ships, and a bunch of hit and miss markers. (Alternatively, the game can be played with pencil and paper by drawing the grids. Here are the rules for that game, known as Salvo.)
 
