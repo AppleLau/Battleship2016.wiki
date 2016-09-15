@@ -8,6 +8,8 @@
 
 [User Interface](https://github.com/AppleLau/Battleship2016/wiki/User-interface)
 
+[Assets](https://github.com/AppleLau/Battleship2016/wiki/Assets)
+
 
 
 
