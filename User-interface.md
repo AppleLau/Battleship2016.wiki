@@ -4,9 +4,9 @@ The main menu consists of several options for the players. For example, "Play No
 
 ## Pre Game Screen
 
-Shows the overview of the game screen before playing
+Shows the overview of the game screen before playing.
 
 ## Game Screen
 
-Shows the game overview while playing 
+Shows the game overview while playing. 
 
