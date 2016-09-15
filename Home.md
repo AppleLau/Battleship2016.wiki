@@ -1,4 +1,4 @@
-# Welcome to the Battleship2016 wiki!
+# Welcome to the Battleship2016!
 
 [Game Overview](https://github.com/AppleLau/Battleship2016/wiki/Game-Overview)
 
