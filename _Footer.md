@@ -1,8 +1,9 @@
-Done by:
+**Done by:**
 
 Lau Siaw Ping
 
 Felicia Bong
 
-Game Title:
+**Game Title:**
+
 Battleship
